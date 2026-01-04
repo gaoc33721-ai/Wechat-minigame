@@ -1,0 +1,15 @@
+{
+  "description": "Three.js Jump Game",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true
+  },
+  "compileType": "game",
+  "libVersion": "2.19.4",
+  "appid": "wxa1356f91beee287c",
+  "projectname": "jump-jump-3d",
+  "condition": {}
+}
